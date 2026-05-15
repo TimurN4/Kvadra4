@@ -1,0 +1,10 @@
+build/
+cmake-build-*/
+*.o
+*.a
+*.so
+*.exe
+media_scanner
+.DS_Store
+.vscode/
+.idea/
